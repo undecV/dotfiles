@@ -25,3 +25,7 @@ if (Get-Command lsd -ErrorAction SilentlyContinue) {
     Set-Alias lt tree
     Set-Alias llz lz
 }
+
+if (Get-Command viddy -ErrorAction SilentlyContinue) {
+    Set-Alias watch viddy
+}
